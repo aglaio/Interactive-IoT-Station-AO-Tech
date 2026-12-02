@@ -65,7 +65,7 @@ Mapeamento de hardware utilizado na placa **Franzininho Wi-Fi LAB01 (ESP32-S2)**
 
 ## 🧩 Diagrama de Blocos do Sistema
 
-
+![image_URL](https://github.com/aglaio/Interactive-IoT-Station-AO-Tech/blob/main/Diagrama%20de%20Blocos.jpeg)
 
 ---
 

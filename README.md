@@ -21,6 +21,7 @@ Estação IoT interativa desenvolvida em **C (ESP-IDF / FreeRTOS)** para a placa
 - [Instalação, Configuração e Compilação](#-instalação-configuração-e-compilação)
 - [Manual de Operação e Interface OLED](#-manual-de-operação-e-interface-oled)
 - [Relatório Técnico e Justificativas de Projeto](#-relatório-técnico-e-justificativas-de-projeto)
+- [Vídeo de Demonstração](#-video-de-demonstracao)
 
 ---
 
@@ -174,3 +175,10 @@ O desenvolvimento sobre o **ESP-IDF** permite explorar recursos determinísticos
 * **Sistema de Arquivos LittleFS na Memória Flash:** optou-se pelo **LittleFS** em detrimento do SPIFFS devido à sua resiliência contra perda súbita de energia (*power-loss resilience*), nivelamento de desgaste (*wear leveling*) nos blocos da Flash SPI e controle rigoroso de tamanho de arquivo, impedindo o esgotamento da partição durante longos períodos de operação autônoma.
 * **Controle de Atuadores por Hardware PWM (LEDC):** o **Buzzer passivo** (`GPIO17`) é acionado pelo periférico **LEDC** dedicado do ESP32-S2. Isso assegura a geração de uma frequência sonora estável (`4 kHz`) sem sobrecarga da CPU.
 * **Modularização em Componentes ESP-IDF:** a separação estrita entre `configMCU`, `configDisplayOLED`, `sensoresEstufa`, `operLittleFS` e `wifi_mqtt` garante que cada módulo possua interface pública bem definida em seu respectivo arquivo `.h`, facilitando testes unitários, manutenção e reutilização direta em outros projetos baseados na família ESP32.
+
+---
+
+## Vídeo de Demonstração
+Assista à demonstração do projeto em execução:  
+[Vídeo Demonstrativo](https://www.youtube.com/watch?v=md2yC1G9TvU)
+

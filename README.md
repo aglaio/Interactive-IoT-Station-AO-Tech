@@ -21,9 +21,7 @@ Estação IoT interativa desenvolvida em **C (ESP-IDF / FreeRTOS)** para a placa
 - [Instalação, Configuração e Compilação](#-instalação-configuração-e-compilação)
 - [Manual de Operação e Interface OLED](#-manual-de-operação-e-interface-oled)
 - [Relatório Técnico e Justificativas de Projeto](#-relatório-técnico-e-justificativas-de-projeto)
-- [Vídeo de Demonstração](#-vídeo-de-demonstração)
-
-
+- [Vídeo de Demonstração](#v%C3%ADdeo-de-demonstra%C3%A7%C3%A3o)
 
 ---
 

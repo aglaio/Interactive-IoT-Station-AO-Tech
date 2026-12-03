@@ -1,5 +1,5 @@
 
-# 🌐 Interactive IoT Station — Estação de Monitoramento IoT Interativa
+# 🌐 Interactive IoT Station — Estação de Monitoramento IoT Interativa: AO Tech
 
 ![Hardware](https://img.shields.io/badge/Hardware-Franzininho%20WiFi%20LAB01%20(ESP32--S2)-blue)
 ![Framework](https://img.shields.io/badge/Framework-ESP--IDF%20v5.x-red)
